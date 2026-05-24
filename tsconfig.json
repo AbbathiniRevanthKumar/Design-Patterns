@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "declaration": false,
+    "sourceMap": false,
+    "strict": true,
+    "target": "es2020",
+    "module": "commonjs"
+  }
+}

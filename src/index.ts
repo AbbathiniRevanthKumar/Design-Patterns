@@ -1,0 +1,53 @@
+import { command_main } from "./BehavioralPatterns/Command";
+import { iterator_main } from "./BehavioralPatterns/Iterator";
+import { observer_main } from "./BehavioralPatterns/Observer";
+import { strategy_main } from "./BehavioralPatterns/Strategy";
+import { runSocialNetwork } from "./Class Relationships/Association2";
+import { NotificationMain } from "./CreationalPatterns/AbstractFactory/NotiflicationSystem";
+import { themeMain } from "./CreationalPatterns/AbstractFactory/ThemeFactory";
+import { emailSetup } from "./CreationalPatterns/Builder/EmailBuilder";
+import main from "./CreationalPatterns/FactoryMethod/DocumentExportSystem";
+import { countingManager } from "./CreationalPatterns/Singleton/Counter";
+import { cacheManager } from "./CreationalPatterns/Singleton/InMemoryCache";
+import { logger } from "./CreationalPatterns/Singleton/Logger";
+import { dataExporter } from "./OOPS/Abstraction";
+import { BankAccountService, orderService } from "./OOPS/ClassAndObjects";
+import { ShoppingCartService, tempSensor } from "./OOPS/Encapsulation";
+import { startTrafficLights } from "./OOPS/Enums";
+import { checkoutItems, loggigService } from "./OOPS/Interfaces";
+import { thermMain } from "./StructuralPatterns/Adapter";
+import { bridge } from "./StructuralPatterns/Bridge";
+import { menuSystem } from "./StructuralPatterns/Composite";
+import { pizzaShop } from "./StructuralPatterns/Decorator";
+import { homeMain } from "./StructuralPatterns/Facade";
+import { proxy_main } from "./StructuralPatterns/Proxy";
+// import "./Class Relationships/Association"
+// import "./CreationalPatterns/Prototype/EmailSystem"
+
+// orderService();
+// BankAccountService();
+// startTrafficLights();
+// checkoutItems();
+// loggigService();
+// tempSensor();
+// ShoppingCartService();
+// dataExporter();
+
+// runSocialNetwork();
+// cacheManager;
+// countingManager();
+// logger();
+// emailSetup();
+// main();
+// NotificationMain();
+// themeMain();
+// thermMain();
+// homeMain();
+// pizzaShop();
+// menuSystem();
+// proxy_main();
+// bridge();
+// strategy_main();
+// iterator_main();
+// observer_main();
+command_main();
